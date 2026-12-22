@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 13:43",
-  "period": "2025-07-23 〜 2026-11-27（18回分）",
+  "generated_at": "2026-12-22 17:20",
+  "period": "2025-07-23 〜 2026-12-21（19回分）",
   "note": "※ 個人情報を含まないハッシュ化済みデータ（HMAC-SHA256・プロジェクト固有salt）から集計。2025年6月26日のシナリオはMyASP上でデータ不整合のため未集計。",
   "matrix": [
     {
@@ -146,164 +146,178 @@
       "一般": 733,
       "LINE": 0,
       "招待": 0
+    },
+    {
+      "date": "2026-12-21",
+      "total": 523,
+      "メンバー(NFT)": 0,
+      "一般": 523,
+      "LINE": 0,
+      "招待": 0
     }
   ],
   "cohort_to_latest": [
     {
       "date": "2025-07-23",
       "base": 33,
-      "continued": 10,
-      "rate": 30.3
+      "continued": 6,
+      "rate": 18.2
     },
     {
       "date": "2025-08-28",
       "base": 52,
-      "continued": 18,
-      "rate": 34.6
+      "continued": 10,
+      "rate": 19.2
     },
     {
       "date": "2025-09-10",
       "base": 67,
-      "continued": 12,
-      "rate": 17.9
+      "continued": 8,
+      "rate": 11.9
     },
     {
       "date": "2025-09-19",
       "base": 56,
-      "continued": 24,
-      "rate": 42.9
+      "continued": 14,
+      "rate": 25.0
     },
     {
       "date": "2025-10-21",
       "base": 63,
-      "continued": 23,
-      "rate": 36.5
+      "continued": 18,
+      "rate": 28.6
     },
     {
       "date": "2025-12-03",
       "base": 303,
-      "continued": 70,
-      "rate": 23.1
+      "continued": 59,
+      "rate": 19.5
     },
     {
       "date": "2026-01-27",
       "base": 94,
-      "continued": 34,
-      "rate": 36.2
+      "continued": 30,
+      "rate": 31.9
     },
     {
       "date": "2026-02-18",
       "base": 595,
-      "continued": 118,
-      "rate": 19.8
+      "continued": 91,
+      "rate": 15.3
     },
     {
       "date": "2026-03-18",
       "base": 984,
-      "continued": 162,
-      "rate": 16.5
+      "continued": 129,
+      "rate": 13.1
     },
     {
       "date": "2026-04-23",
       "base": 1047,
-      "continued": 222,
-      "rate": 21.2
+      "continued": 169,
+      "rate": 16.1
     },
     {
       "date": "2026-05-15",
       "base": 411,
-      "continued": 120,
-      "rate": 29.2
+      "continued": 102,
+      "rate": 24.8
     },
     {
       "date": "2026-06-23",
       "base": 458,
-      "continued": 135,
-      "rate": 29.5
+      "continued": 118,
+      "rate": 25.8
     },
     {
       "date": "2026-07-17",
       "base": 470,
-      "continued": 138,
-      "rate": 29.4
+      "continued": 126,
+      "rate": 26.8
     },
     {
       "date": "2026-08-21",
       "base": 929,
-      "continued": 213,
-      "rate": 22.9
+      "continued": 177,
+      "rate": 19.1
     },
     {
       "date": "2026-09-16",
       "base": 1298,
-      "continued": 322,
-      "rate": 24.8
+      "continued": 229,
+      "rate": 17.6
     },
     {
       "date": "2026-09-30",
       "base": 652,
-      "continued": 190,
-      "rate": 29.1
+      "continued": 146,
+      "rate": 22.4
     },
     {
       "date": "2026-10-26",
       "base": 501,
-      "continued": 183,
-      "rate": 36.5
+      "continued": 154,
+      "rate": 30.7
+    },
+    {
+      "date": "2026-11-27",
+      "base": 733,
+      "continued": 220,
+      "rate": 30.0
     }
   ],
   "latest": {
-    "date": "2026-11-27",
-    "total": 733,
-    "new": 273,
-    "repeat": 460,
-    "new_pct": 37.2,
-    "repeat_pct": 62.8
+    "date": "2026-12-21",
+    "total": 523,
+    "new": 159,
+    "repeat": 364,
+    "new_pct": 30.4,
+    "repeat_pct": 69.6
   },
   "tier": {
-    "新規": 273,
-    "2回目": 85,
-    "3回以上": 375
+    "新規": 159,
+    "2回目": 67,
+    "3回以上": 297
   },
   "streak3": {
     "dates": [
-      "2026-09-30",
       "2026-10-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-21"
     ],
-    "count": 103,
-    "rate_of_latest": 14.1,
-    "tier3_consecutive": 103,
-    "tier3_intermittent": 272
+    "count": 117,
+    "rate_of_latest": 22.4,
+    "tier3_consecutive": 117,
+    "tier3_intermittent": 180
   },
   "kpi": {
     "definition_changed": "2026-10-28",
-    "from": "2026-10-26",
-    "to": "2026-11-27",
-    "days": 32,
-    "prev_interval": "2026-09-30→2026-10-26",
+    "from": "2026-11-27",
+    "to": "2026-12-21",
+    "days": 24,
+    "prev_interval": "2026-10-26→2026-11-27",
     "continuity": {
-      "numerator": 183,
-      "denominator": 501,
-      "rate": 36.5
+      "numerator": 220,
+      "denominator": 733,
+      "rate": 30.0
     },
-    "continuity_delta": 10.1,
+    "continuity_delta": -6.5,
     "f2": {
-      "numerator": 10,
-      "denominator": 123,
-      "rate": 8.1
+      "numerator": 34,
+      "denominator": 273,
+      "rate": 12.5
     },
-    "f2_delta": 1.2,
+    "f2_delta": 4.4,
     "f2_target": 25.0,
-    "f2_gap": -16.9,
+    "f2_gap": -12.5,
     "repeater": {
-      "numerator": 173,
-      "denominator": 378,
-      "rate": 45.8
+      "numerator": 186,
+      "denominator": 460,
+      "rate": 40.4
     },
-    "repeater_delta": 7.4,
+    "repeater_delta": -5.4,
     "repeater_target": 60.0,
-    "repeater_gap": -14.2
+    "repeater_gap": -19.6
   },
   "consecutive": {
     "note": "開催順で直前の回→その回の連続で計算（2026-10-28 定義変更）。新規＝その回が初申込、リピーター＝その回の時点で2回目以上。",
@@ -677,24 +691,46 @@
           "denominator": 378,
           "rate": 45.8
         }
+      },
+      {
+        "from": "2026-11-27",
+        "to": "2026-12-21",
+        "days": 24,
+        "from_total": 733,
+        "to_total": 523,
+        "continuity": {
+          "numerator": 220,
+          "denominator": 733,
+          "rate": 30.0
+        },
+        "f2": {
+          "numerator": 34,
+          "denominator": 273,
+          "rate": 12.5
+        },
+        "repeater": {
+          "numerator": 186,
+          "denominator": 460,
+          "rate": 40.4
+        }
       }
     ]
   },
   "legacy_kpi": {
     "note": "2026-10-28 定義変更により画面から除外（旧F2・旧ロイヤルは分母が積み上がる残余型のため）。参考保存のみ。",
-    "f2_rate": 3.4,
-    "f2_numerator": 85,
-    "f2_denominator": 2464,
+    "f2_rate": 2.5,
+    "f2_numerator": 67,
+    "f2_denominator": 2652,
     "f2_target": 25.0,
-    "f2_gap": -21.6,
-    "loyal_rate": 24.9,
-    "loyal_numerator": 375,
-    "loyal_denominator": 1508,
+    "f2_gap": -22.5,
+    "loyal_rate": 18.6,
+    "loyal_numerator": 297,
+    "loyal_denominator": 1593,
     "loyal_target": 60.0,
-    "loyal_gap": -35.1
+    "loyal_gap": -41.4
   },
   "totals": {
-    "cumulative_unique": 4245
+    "cumulative_unique": 4404
   },
   "attendance": {
     "note": "Zoom滞在合計30分以上（2026-09-28確定）× MyASP申込者の突合（開催翌日にラベル付与）。突合できない分は未特定として不参加側に含む。",
@@ -722,9 +758,9 @@
           "rate": 78.7
         },
         "absent_any_future": {
-          "numerator": 253,
+          "numerator": 257,
           "denominator": 351,
-          "rate": 72.1
+          "rate": 73.2
         }
       },
       {
@@ -745,14 +781,14 @@
           "rate": 37.9
         },
         "attended_any_future": {
-          "numerator": 144,
+          "numerator": 145,
           "denominator": 209,
-          "rate": 68.9
+          "rate": 69.4
         },
         "absent_any_future": {
-          "numerator": 367,
+          "numerator": 380,
           "denominator": 718,
-          "rate": 51.1
+          "rate": 52.9
         }
       },
       {
@@ -773,14 +809,14 @@
           "rate": 20.6
         },
         "attended_any_future": {
-          "numerator": 186,
+          "numerator": 196,
           "denominator": 345,
-          "rate": 53.9
+          "rate": 56.8
         },
         "absent_any_future": {
-          "numerator": 364,
+          "numerator": 395,
           "denominator": 953,
-          "rate": 38.2
+          "rate": 41.4
         }
       },
       {
@@ -801,14 +837,14 @@
           "rate": 23.3
         },
         "attended_any_future": {
-          "numerator": 106,
+          "numerator": 118,
           "denominator": 222,
-          "rate": 47.7
+          "rate": 53.2
         },
         "absent_any_future": {
-          "numerator": 153,
+          "numerator": 163,
           "denominator": 430,
-          "rate": 35.6
+          "rate": 37.9
         }
       },
       {
@@ -829,14 +865,14 @@
           "rate": 34.7
         },
         "attended_any_future": {
-          "numerator": 67,
+          "numerator": 82,
           "denominator": 164,
-          "rate": 40.9
+          "rate": 50.0
         },
         "absent_any_future": {
-          "numerator": 117,
+          "numerator": 139,
           "denominator": 337,
-          "rate": 34.7
+          "rate": 41.2
         }
       },
       {
@@ -845,6 +881,34 @@
         "attended": 247,
         "absent": 486,
         "attendance_rate": 33.7,
+        "next_date": "2026-12-21",
+        "attended_next": {
+          "numerator": 96,
+          "denominator": 247,
+          "rate": 38.9
+        },
+        "absent_next": {
+          "numerator": 125,
+          "denominator": 486,
+          "rate": 25.7
+        },
+        "attended_any_future": {
+          "numerator": 96,
+          "denominator": 247,
+          "rate": 38.9
+        },
+        "absent_any_future": {
+          "numerator": 125,
+          "denominator": 486,
+          "rate": 25.7
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "applicants": 523,
+        "attended": 126,
+        "absent": 397,
+        "attendance_rate": 24.1,
         "next_date": null,
         "attended_next": null,
         "absent_next": null,
